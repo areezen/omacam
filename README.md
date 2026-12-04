@@ -1,7 +1,7 @@
 # Omacam
 
 <img alt="Built for Omarchy: App" height="20" src="https://raw.githubusercontent.com/tcballard/omarchy-badges/75975e5b5bf75e7ede3764bcd2950046f7abfe2c/badges/v1/omarchy-app.svg">
-<img alt="ci" height="20" src="https://github.com/areen-dev/omacam/actions/workflows/ci.yml/badge.svg">
+<img alt="ci" height="20" src="https://github.com/areezen/omacam/actions/workflows/ci.yml/badge.svg">
 
 A native webcam app for Omarchy: live preview, photo capture and video recording
 with device, resolution, pixel-format and frame-rate settings taken from the
