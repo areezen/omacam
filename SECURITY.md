@@ -4,8 +4,8 @@
 
 Report privately through GitHub's private vulnerability reporting:
 **Security → Advisories → "Report a vulnerability"** on
-https://github.com/areen-dev/omacam, or open
-https://github.com/areen-dev/omacam/security/advisories/new directly.
+https://github.com/areezen/omacam, or open
+https://github.com/areezen/omacam/security/advisories/new directly.
 
 Include what you found, how to reproduce it, and the affected version. You
 can expect an acknowledgement within a few days. Fixes ship as patch releases
